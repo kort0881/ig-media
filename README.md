@@ -1,2 +1,3 @@
 # ig-media
-Медиа для Instagram-публикаций (временные публичные ссылки)
+
+Публичные ссылки для Instagram Content Publishing API.
